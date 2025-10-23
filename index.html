@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Orders - ShopFlow</title>
+
+    <!-- Google Material Symbols (Rounded style) -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="header-content">
+        <!-- Logo & Brand -->
+        <div class="brand">
+          <span class="brand-icon">▲</span>
+          <span class="brand-text">ShopFlow</span>
+          <span class="badge-enterprise">Enterprise</span>
+        </div>
+
+        <!-- Right Menu -->
+        <div class="header-right">
+          <button class="btn-header">
+            <span class="material-symbols-rounded">local_shipping</span>
+            <!-- Ship orders -->
+          </button>
+          <a href="#" class="header-link">Feedback</a>
+          <a href="#" class="header-link">Changelog</a>
+          <a href="#" class="header-link">Help</a>
+          <a href="#" class="header-link">Docs</a>
+          <div class="notification-icon">
+            <span class="material-symbols-rounded">notifications</span>
+            <span class="notification-badge">5</span>
+          </div>
+          <div class="user-avatar">
+            <img src="https://i.pravatar.cc/80?img=15" alt="User Avatar" />
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Navigation Tabs -->
+    <nav class="nav-tabs">
+      <a href="#" class="nav-tab">Overview</a>
+      <a href="#" class="nav-tab active">Orders</a>
+      <a href="#" class="nav-tab">Products</a>
+      <a href="#" class="nav-tab">Customers</a>
+      <a href="#" class="nav-tab">Analytics</a>
+      <a href="#" class="nav-tab">Settings</a>
+    </nav>
+
+    <!-- Main Container -->
+    <main class="container">
+      Stats Bar
+      <div class="stats-bar">
+        <div class="stat-card">
+          <span class="stat-label">Total Orders</span>
+          <span class="stat-value">1,247</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Processing</span>
+          <span class="stat-value">18</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Shipped</span>
+          <span class="stat-value">32</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-label">Delivered Today</span>
+          <span class="stat-value">45</span>
+        </div>
+      </div>
+
+      <!-- Page Header -->
+      <div class="page-header">
+        <h1>Orders</h1>
+        <button class="btn-primary">
+          <span class="material-symbols-rounded">add</span>
+          Create Order
+        </button>
+      </div>
+
+      <!-- Filters Bar -->
+      <div class="filters-bar">
+        <div class="filter-group">
+          <button class="filter-dropdown">
+            <span class="material-symbols-rounded">filter_list</span>
+            All Status
+            <span class="material-symbols-rounded">expand_more</span>
+          </button>
+          <button class="filter-dropdown">
+            <span class="material-symbols-rounded">calendar_today</span>
+            Last 30 days
+            <span class="material-symbols-rounded">expand_more</span>
+          </button>
+          <button class="filter-dropdown">
+            <span class="material-symbols-rounded">person</span>
+            All Customers
+            <span class="material-symbols-rounded">expand_more</span>
+          </button>
+          <button class="filter-dropdown">
+            <span class="material-symbols-rounded">payments</span>
+            Payment Status
+            <span class="material-symbols-rounded">expand_more</span>
+          </button>
+        </div>
+        <div class="search-box">
+          <span class="material-symbols-rounded">search</span>
+          <input type="text" placeholder="Search orders..." />
+        </div>
+      </div>
+
+      <!-- Main Content Grid -->
+      <div class="content-grid">
+        <!-- Order List -->
+        <div class="order-list">
+          <!-- Order Item 1 -->
+          <div class="order-item active">
+            <div class="order-checkbox">
+              <input type="checkbox" id="order-1" />
+              <label for="order-1"></label>
+            </div>
+            <div class="order-content">
+              <div class="order-header">
+                <span class="order-id">ORD-2025-1847</span>
+                <span class="badge-status processing">
+                  <span class="status-dot"></span>
+                  Processing
+                </span>
+                <span class="badge-payment paid">Paid</span>
+              </div>
+              <div class="order-meta">
+                <div class="customer-info">
+                  <img
+                    src="https://i.pravatar.cc/40?img=25"
+                    alt="Customer"
+                    class="customer-avatar"
+                  />
+                  <span class="customer-name">Emma Wilson</span>
+                </div>
+                <span class="order-time">15m ago</span>
+                <span class="order-items">
+                  <span class="material-symbols-rounded">inventory_2</span>
+                  3 items
+                </span>
+                <span class="order-amount">$284.97</span>
+              </div>
+            </div>
+            <button class="order-menu">
+              <span class="material-symbols-rounded">more_horiz</span>
+            </button>
+          </div>
+
+          <!-- Order Item 2 -->
+          <div class="order-item">
+            <div class="order-checkbox">
+              <input type="checkbox" id="order-2" />
+              <label for="order-2"></label>
+            </div>
+            <div class="order-content">
+              <div class="order-header">
+                <span class="order-id">ORD-2025-1846</span>
+                <span class="badge-status shipped">
+                  <span class="status-dot"></span>
+                  Shipped
+                </span>
+                <span class="badge-payment paid">Paid</span>
+              </div>
+              <div class="order-meta">
+                <div class="customer-info">
+                  <img
+                    src="https://i.pravatar.cc/40?img=32"
+                    alt="Customer"
+                    class="customer-avatar"
+                  />
+                  <span class="customer-name">Michael Chen</span>
+                </div>
+                <span class="order-time">1h ago</span>
+                <span class="order-items">
+                  <span class="material-symbols-rounded">inventory_2</span>
+                  2 items
+                </span>
+                <span class="order-amount">$159.98</span>
+              </div>
+            </div>
+            <button class="order-menu">
+              <span class="material-symbols-rounded">more_horiz</span>
+            </button>
+          </div>
+
+          <!-- Order Item 3 -->
+          <div class="order-item">
+            <div class="order-checkbox">
+              <input type="checkbox" id="order-3" />
+              <label for="order-3"></label>
+            </div>
+            <div class="order-content">
+              <div class="order-header">
+                <span class="order-id">ORD-2025-1845</span>
+                <span class="badge-status delivered">
+                  <span class="status-dot"></span>
+                  Delivered
+                </span>
+                <span class="badge-payment paid">Paid</span>
+              </div>
+              <div class="order-meta">
+                <div class="customer-info">
+                  <img
+                    src="https://i.pravatar.cc/40?img=45"
+                    alt="Customer"
+                    class="customer-avatar"
+                  />
+                  <span class="customer-name">Sarah Johnson</span>
+                </div>
+                <span class="order-time">2h ago</span>
+                <span class="order-items">
+                  <span class="material-symbols-rounded">inventory_2</span>
+                  5 items
+                </span>
+                <span class="order-amount">$429.95</span>
+              </div>
+            </div>
+            <button class="order-menu">
+              <span class="material-symbols-rounded">more_horiz</span>
+            </button>
+          </div>
+
+          <!-- Order Item 4 -->
+          <div class="order-item">
+            <div class="order-checkbox">
+              <input type="checkbox" id="order-4" />
+              <label for="order-4"></label>
+            </div>
+            <div class="order-content">
+              <div class="order-header">
+                <span class="order-id">ORD-2025-1844</span>
+                <span class="badge-status pending">
+                  <span class="status-dot"></span>
+                  Pending
+                </span>
+                <span class="badge-payment pending">Pending</span>
+              </div>
+              <div class="order-meta">
+                <div class="customer-info">
+                  <img
+                    src="https://i.pravatar.cc/40?img=51"
+                    alt="Customer"
+                    class="customer-avatar"
+                  />
+                  <span class="customer-name">David Martinez</span>
+                </div>
+                <span class="order-time">3h ago</span>
+                <span class="order-items">
+                  <span class="material-symbols-rounded">inventory_2</span>
+                  1 item
+                </span>
+                <span class="order-amount">$89.99</span>
+              </div>
+            </div>
+            <button class="order-menu">
+              <span class="material-symbols-rounded">more_horiz</span>
+            </button>
+          </div>
+
+          <!-- Order Item 5 -->
+          <div class="order-item">
+            <div class="order-checkbox">
+              <input type="checkbox" id="order-5" />
+              <label for="order-5"></label>
+            </div>
+            <div class="order-content">
+              <div class="order-header">
+                <span class="order-id">ORD-2025-1843</span>
+                <span class="badge-status processing">
+                  <span class="status-dot"></span>
+                  Processing
+                </span>
+                <span class="badge-payment paid">Paid</span>
+              </div>
+              <div class="order-meta">
+                <div class="customer-info">
+                  <img
+                    src="https://i.pravatar.cc/40?img=60"
+                    alt="Customer"
+                    class="customer-avatar"
+                  />
+                  <span class="customer-name">Lisa Anderson</span>
+                </div>
+                <span class="order-time">4h ago</span>
+                <span class="order-items">
+                  <span class="material-symbols-rounded">inventory_2</span>
+                  4 items
+                </span>
+                <span class="order-amount">$324.96</span>
+              </div>
+            </div>
+            <button class="order-menu">
+              <span class="material-symbols-rounded">more_horiz</span>
+            </button>
+          </div>
+
+          <!-- Order Item 6 -->
+          <div class="order-item">
+            <div class="order-checkbox">
+              <input type="checkbox" id="order-6" />
+              <label for="order-6"></label>
+            </div>
+            <div class="order-content">
+              <div class="order-header">
+                <span class="order-id">ORD-2025-1842</span>
+                <span class="badge-status cancelled">
+                  <span class="status-dot"></span>
+                  Cancelled
+                </span>
+                <span class="badge-payment refunded">Refunded</span>
+              </div>
+              <div class="order-meta">
+                <div class="customer-info">
+                  <img
+                    src="https://i.pravatar.cc/40?img=22"
+                    alt="Customer"
+                    class="customer-avatar"
+                  />
+                  <span class="customer-name">Robert Kim</span>
+                </div>
+                <span class="order-time">5h ago</span>
+                <span class="order-items">
+                  <span class="material-symbols-rounded">inventory_2</span>
+                  2 items
+                </span>
+                <span class="order-amount">$149.98</span>
+              </div>
+            </div>
+            <button class="order-menu">
+              <span class="material-symbols-rounded">more_horiz</span>
+            </button>
+          </div>
+
+          <!-- Order Item 7 -->
+          <div class="order-item">
+            <div class="order-checkbox">
+              <input type="checkbox" id="order-7" />
+              <label for="order-7"></label>
+            </div>
+            <div class="order-content">
+              <div class="order-header">
+                <span class="order-id">ORD-2025-1841</span>
+                <span class="badge-status shipped">
+                  <span class="status-dot"></span>
+                  Shipped
+                </span>
+                <span class="badge-payment paid">Paid</span>
+              </div>
+              <div class="order-meta">
+                <div class="customer-info">
+                  <img
+                    src="https://i.pravatar.cc/40?img=38"
+                    alt="Customer"
+                    class="customer-avatar"
+                  />
+                  <span class="customer-name">Amanda Foster</span>
+                </div>
+                <span class="order-time">6h ago</span>
+                <span class="order-items">
+                  <span class="material-symbols-rounded">inventory_2</span>
+                  3 items
+                </span>
+                <span class="order-amount">$219.97</span>
+              </div>
+            </div>
+            <button class="order-menu">
+              <span class="material-symbols-rounded">more_horiz</span>
+            </button>
+          </div>
+
+          <!-- Order Item 8 -->
+          <div class="order-item">
+            <div class="order-checkbox">
+              <input type="checkbox" id="order-8" />
+              <label for="order-8"></label>
+            </div>
+            <div class="order-content">
+              <div class="order-header">
+                <span class="order-id">ORD-2025-1840</span>
+                <span class="badge-status delivered">
+                  <span class="status-dot"></span>
+                  Delivered
+                </span>
+                <span class="badge-payment paid">Paid</span>
+              </div>
+              <div class="order-meta">
+                <div class="customer-info">
+                  <img
+                    src="https://i.pravatar.cc/40?img=70"
+                    alt="Customer"
+                    class="customer-avatar"
+                  />
+                  <span class="customer-name">Chris Thompson</span>
+                </div>
+                <span class="order-time">7h ago</span>
+                <span class="order-items">
+                  <span class="material-symbols-rounded">inventory_2</span>
+                  6 items
+                </span>
+                <span class="order-amount">$549.94</span>
+              </div>
+            </div>
+            <button class="order-menu">
+              <span class="material-symbols-rounded">more_horiz</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Order Detail Panel -->
+        <div class="order-panel">
+          <div class="order-panel-header">
+            <div class="order-title-section">
+              <h2>Order Details</h2>
+              <span class="order-id-large">ORD-2025-1847</span>
+            </div>
+            <div class="order-actions">
+              <button class="btn-icon" title="Download Invoice">
+                <span class="material-symbols-rounded">download</span>
+              </button>
+              <button class="btn-icon" title="Send Email">
+                <span class="material-symbols-rounded">mail</span>
+              </button>
+              <button class="btn-icon" title="More">
+                <span class="material-symbols-rounded">more_vert</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="order-status-section">
+            <div class="status-row">
+              <span class="badge-status processing large">
+                <span class="status-dot"></span>
+                Processing
+              </span>
+              <span class="badge-payment paid large">Paid</span>
+            </div>
+            <p class="order-date">Placed on January 15, 2025 at 2:45 PM</p>
+          </div>
+
+          <!-- Customer Information -->
+          <div class="info-section">
+            <h3>Customer Information</h3>
+            <div class="customer-detail-card">
+              <img
+                src="https://i.pravatar.cc/60?img=25"
+                alt="Customer"
+                class="customer-avatar-large"
+              />
+              <div class="customer-details">
+                <strong>Emma Wilson</strong>
+                <span class="customer-email">emma.wilson@email.com</span>
+                <span class="customer-phone">+1 (555) 123-4567</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Shipping Address -->
+          <div class="info-section">
+            <h3>Shipping Address</h3>
+            <div class="address-card">
+              <p><strong>Emma Wilson</strong></p>
+              <p>123 Main Street, Apt 4B</p>
+              <p>San Francisco, CA 94102</p>
+              <p>United States</p>
+            </div>
+          </div>
+
+          <!-- Order Items -->
+          <div class="info-section">
+            <h3>Order Items</h3>
+            <div class="items-table">
+              <div class="item-row">
+                <div class="item-info">
+                  <div class="item-image">
+                    <img src="https://images.unsplash.com/photo-1612858249784-5883876e0d52?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1170MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1074" alt="Wireless Bluetooth Headphones">
+                  </div>
+                  <div class="item-details">
+                    <strong>Wireless Bluetooth Headphones</strong>
+                    <span class="item-sku">SKU: WBH-2024-BLK</span>
+                  </div>
+                </div>
+                <div class="item-quantity">Qty: 1</div>
+                <div class="item-price">$129.99</div>
+              </div>
+
+              <div class="item-row">
+                <div class="item-info">
+                  <div class="item-image">
+                    <img src="https://images.unsplash.com/photo-1595756630452-736bc8ef3693?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1170" alt="USB-C Charging Cable (2-Pack)">
+                  </div>
+                  <div class="item-details">
+                    <strong>USB-C Charging Cable (2-Pack)</strong>
+                    <span class="item-sku">SKU: USBC-2PK-WHT</span>
+                  </div>
+                </div>
+                <div class="item-quantity">Qty: 2</div>
+                <div class="item-price">$39.98</div>
+              </div>
+
+              <div class="item-row">
+                <div class="item-info">
+                  <div class="item-image">
+                     <img src="https://images.unsplash.com/flagged/photo-1497852454821-42a58d657651?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1073" alt="Premium Phone Case">
+                  </div>
+                  <div class="item-details">
+                    <strong>Premium Phone Case</strong>
+                    <span class="item-sku">SKU: PPC-2024-BLU</span>
+                  </div>
+                </div>
+                <div class="item-quantity">Qty: 1</div>
+                <div class="item-price">$49.99</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Order Summary -->
+          <div class="info-section">
+            <h3>Order Summary</h3>
+            <div class="summary-table">
+              <div class="summary-row">
+                <span>Subtotal</span>
+                <span>$219.96</span>
+              </div>
+              <div class="summary-row">
+                <span>Shipping</span>
+                <span>$15.00</span>
+              </div>
+              <div class="summary-row">
+                <span>Tax</span>
+                <span>$50.01</span>
+              </div>
+              <div class="summary-row total">
+                <strong>Total</strong>
+                <strong>$284.97</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- Payment Information -->
+          <div class="info-section">
+            <h3>Payment Information</h3>
+            <div class="payment-card">
+              <div class="payment-method">
+                <span class="material-symbols-rounded">credit_card</span>
+                <div>
+                  <strong>Visa ending in 4242</strong>
+                  <span class="payment-date">Paid on January 15, 2025</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Shipping Information -->
+          <div class="info-section">
+            <h3>Shipping Information</h3>
+            <div class="shipping-card">
+              <div class="shipping-method">
+                <span class="material-symbols-rounded">local_shipping</span>
+                <div>
+                  <strong>Standard Shipping (3-5 business days)</strong>
+                  <span class="tracking-number"
+                    >Tracking: 1Z999AA10123456784</span
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Order Timeline -->
+          <div class="info-section">
+            <h3>Order Timeline</h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-dot processing"></div>
+                <div class="timeline-content">
+                  <strong>Order Processing</strong>
+                  <span class="timeline-time">15 minutes ago</span>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-dot completed"></div>
+                <div class="timeline-content">
+                  <strong>Payment Confirmed</strong>
+                  <span class="timeline-time">15 minutes ago</span>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="timeline-dot completed"></div>
+                <div class="timeline-content">
+                  <strong>Order Placed</strong>
+                  <span class="timeline-time">15 minutes ago</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="panel-actions">
+            <button class="btn-secondary">
+              <span class="material-symbols-rounded">print</span>
+              Print Invoice
+            </button>
+            <button class="btn-primary">
+              <span class="material-symbols-rounded">update</span>
+              Update Status
+            </button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
